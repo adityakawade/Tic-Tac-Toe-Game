@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tic tac toe game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Tic Tac Toe</h1>
+        <div class="status" id="status">Player X's Turn</div>
+        <div class="grid">
+            <div class="row">
+                <div onclick="handleClick(this)" class="col" id="0"></div>
+                <div onclick="handleClick(this)" class="col" id="1"></div>
+                <div onclick="handleClick(this)" class="col" id="2"></div>
+            </div>
+            <div class="row">
+                <div onclick="handleClick(this)" class="col" id="3"></div>
+                <div onclick="handleClick(this)" class="col" id="4"></div>
+                <div onclick="handleClick(this)" class="col" id="5"></div>
+            </div>
+            <div class="row">
+                <div onclick="handleClick(this)" class="col" id="6"></div>
+                <div onclick="handleClick(this)" class="col" id="7"></div>
+                <div onclick="handleClick(this)" class="col" id="8"></div>
+            </div>
+        </div>
+        <button class="reset-btn" onclick="resetGame()">Reset Game</button>
+    </div>
+    <script src="./index.js"></script>
+</body>
+
+</html>
